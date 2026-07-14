@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://youtu.be/Pz_UcC3BwXY">
-    <img src="https://img.youtube.com/vi/Pz_UcC3BwXY/0.jpg" alt="Cursor 3.11 Update Just Dropped: Parallel AI Coding is Here!">
+  <a href="https://youtu.be/7ZtrQYWbO8g">
+    <img src="https://img.youtube.com/vi/7ZtrQYWbO8g/0.jpg" alt="Cursor 3.11 Update Just Dropped: Parallel AI Coding is Here!">
   </a>
-  <h3>📺 <a href="https://youtu.be/Pz_UcC3BwXY">Watch the full tutorial on YouTube</a></h3>
+  <h3>📺 <a href="https://youtu.be/7ZtrQYWbO8g">Watch the full tutorial on YouTube</a></h3>
 </div>
 
 # 🚀 Cursor 3.11: Supercharged AI Code Editor

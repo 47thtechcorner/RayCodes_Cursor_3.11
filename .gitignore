@@ -1,0 +1,12 @@
+node_modules/
+.env
+dist/
+build/
+*.log
+*.model
+*.bin
+*.pt
+*.pth
+*.gguf
+.vscode/
+.DS_Store
